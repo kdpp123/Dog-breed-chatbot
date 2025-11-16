@@ -1,0 +1,16 @@
+[theme]
+
+# A warm, friendly primary color (like a light brown or tan)
+primaryColor="#8D6E63"
+
+# A clean, off-white/cream background
+backgroundColor="#FAF9F6"
+
+# A light beige for the background of chat inputs, buttons, etc.
+secondaryBackgroundColor="#F0EBE3"
+
+# Standard dark grey text instead of harsh black
+textColor="#333333"
+
+# You can also specify fonts
+# font="sans serif"
